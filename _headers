@@ -4,14 +4,15 @@
 # and <style> blocks in index.html <head>. If you edit any of those blocks, recompute the
 # hashes (see README) or the page will stop animating.
 
+# Sofign (sofign.com) previews this site in a window on its works screen,
+# so it may frame it; every other site still can't.
 /*
   X-Content-Type-Options: nosniff
-  X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
   Cross-Origin-Opener-Policy: same-origin
   Strict-Transport-Security: max-age=31536000; includeSubDomains
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'sha256-QMBfRNc1yK1uVc2fpNc2LQgLVfUOZ98RF1Kx99ydFFk=' 'sha256-7HAzeTQbdi4IbDPYbn9oaMmg288/HD1abs7r9XD3R8s='; style-src 'self' https://fonts.googleapis.com 'sha256-U/s2vpd9jsyr5P3rFC1WBIFML0OhnmGQkOjabQa7Hiw='; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'sha256-QMBfRNc1yK1uVc2fpNc2LQgLVfUOZ98RF1Kx99ydFFk=' 'sha256-7HAzeTQbdi4IbDPYbn9oaMmg288/HD1abs7r9XD3R8s='; style-src 'self' https://fonts.googleapis.com 'sha256-U/s2vpd9jsyr5P3rFC1WBIFML0OhnmGQkOjabQa7Hiw='; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self' https://sofign.com https://www.sofign.com https://sofign.pages.dev https://*.sofign.pages.dev http://localhost:*; upgrade-insecure-requests
 
 # Page: always check for a fresh copy (cheap 304 via ETag).
 /
